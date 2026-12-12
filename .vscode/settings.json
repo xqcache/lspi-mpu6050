@@ -1,0 +1,8 @@
+{
+    "cmake.configureArgs": [
+        "-DCMAKE_EXPORT_COMPILE_COMMANDS:BOOL=TRUE"
+    ],
+    "cmake.environment": {
+        "PATH": "/opt/Qt/6.12.0/macos/bin/:$env{PATH}"
+    }
+}
